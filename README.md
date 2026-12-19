@@ -12,7 +12,7 @@ Inspirado no **PictoDS**, mas pensado para quem quer converter quadrinhos, mang�
 
 - Converte **um ou vários PDFs de uma vez**.
 - Ajusta as páginas para o tamanho das telas do NDS (**256×192** por tela).
-- Gera um arquivo **`.cbz`** ou uma **pasta de imagens** numeradas.
+- Gera um arquivo **`.cbds`** ou uma **pasta de imagens** numeradas.
 - Tem **prévia** da primeira página antes de converter.
 - Interface em português, simples de entender, mas com várias opções.
 
@@ -22,7 +22,7 @@ Inspirado no **PictoDS**, mas pensado para quem quer converter quadrinhos, mang�
 |---|---|
 | **Tamanho / modo** | Duas telas empilhadas (256×384), uma tela (256×192), dividir a página em duas imagens (topo e base) ou tamanho personalizado |
 | **Formato da imagem** | JPG (menor tamanho), PNG, BMP 24 bits ou BMP 8 bits |
-| **Salvar como** | Arquivo `.cbz` (recomendado) ou pasta de imagens |
+| **Salvar como** | Arquivo `.cbds` (recomendado) ou pasta de imagens |
 | **Rotação** | Girar 90° para a esquerda ou para a direita (útil para ler com o DS deitado) |
 | **Cor das bordas** | Branco ou preto, para preencher o espaço que sobrar |
 | **Páginas** | Converta só um trecho, por exemplo `1-10, 15, 20-` (vazio = todas) |
@@ -90,7 +90,7 @@ Você tem duas formas:
 
 1. Desligue o NDS e retire o **cartão SD** (ou use o leitor de cartão do seu flashcart).
 2. Conecte o cartão ao computador.
-3. Copie o arquivo **`.cbz`** (ou a pasta de imagens) para uma pasta no cartão.
+3. Copie o arquivo **`.cbds`** (ou a pasta de imagens) para uma pasta no cartão.
 4. Coloque o cartão de volta, abra o **Comic Books** e escolha o arquivo.
 
 ---
@@ -129,7 +129,7 @@ Confirme que você **extraiu o ZIP** e que abriu o arquivo com **botão direito 
 Executáveis criados com PyInstaller às vezes geram alerta falso. Se preferir, use a instalação com Python (`instalar.bat`), que roda o código-fonte direto.
 
 **O Comic Books não abre o arquivo no NDS**
-Tente trocar a configuração: use **"Pasta de imagens"** em vez de `.cbz`, ou mude o formato (JPG, PNG ou BMP). Cada versão de leitor pode aceitar formatos diferentes. Se achar um que funcione bem, conte nas [Issues](../../issues).
+Tente trocar a configuração: use **"Pasta de imagens"** em vez de `.cbds`, ou mude o formato (JPG, PNG ou BMP). Cada versão de leitor pode aceitar formatos diferentes. Se achar um que funcione bem, conte nas [Issues](../../issues).
 
 **Os arquivos ficaram muito pesados**
 Diminua a qualidade JPG, marque **Preto e branco** ou use o modo de **uma tela só**.
